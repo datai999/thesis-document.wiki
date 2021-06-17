@@ -20,8 +20,8 @@ https://datai999.github.io/thesis/
 
 ## Tech Stack
 
-FE: React, Expo, Kitten-UI
-BE: Java, Spring-boot, Hibernate, Heroku
+- FE: React, Expo, Kitten-UI
+- BE: Java, Spring-boot, Hibernate, Heroku
 
 ## Link repository
 
