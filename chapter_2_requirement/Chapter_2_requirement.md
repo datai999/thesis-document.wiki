@@ -14,6 +14,8 @@ cá nhân có nhu cầu sử dụng. Nhóm đưa ra các vai trò, người dùn
 
 #### 2.2 Tính năng của hệ thống
 
+- Hoạt động trên 3 nền tảng web, ios, android
+
 - Quản lý thông tin nhân sự (Giáo vụ, Giảng viên, Sinh viên)
 
   - Thêm, sửa, xóa, lưu trữ, tìm kiếm

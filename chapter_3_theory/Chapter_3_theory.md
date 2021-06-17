@@ -1,4 +1,34 @@
-#### 3.1 Ứng dụng đa trang và Ứng dụng đơn trang
+### **3. Cơ sở lý thuyết**
+
+#### 3.1 Native App, Hybrid và Cross Platform
+
+<p style='text-align: justify;'>
+&emsp;
+Nhắc đến lập trình ứng dụng di động hiện nay thì ba thuật ngữ quan trọng không thể bỏ qua đó là Native App, Hybrid và Cross Platform.
+Mỗi công nghệ có những ưu điểm và nhược điểm khác nhau cần cân nhắc để lựa chọn phù hợp với dự án.
+</p>
+
+![Hình 1. Native App, Hybrid và Cross Platform](./img/na-h-cp.jpg)
+
+<center> Hình 1. Native App, Hybrid và Cross Platform </center>
+
+##### 3.1.1 Native App
+
+<p style='text-align: justify;'>
+&emsp;
+Native app thường được gọi là ứng dụng gốc. 
+Là những ứng dụng được viết riêng cho một loại nền tảng như iOS, Android, Windows Phone bằng các ngôn ngữ tương ứng.
+</p>
+
+![Hình 2. Native App](./img/na.jpg)
+
+<center> Hình 2. Native App </center>
+
+Ưu điểm
+
+<div style="page-break-after: always;"></div>
+
+#### 3.2 Ứng dụng đa trang và Ứng dụng đơn trang
 
 <p style='text-align: justify;'>
 &emsp;
@@ -9,7 +39,7 @@ Vì vậy để có thể phát triển ứng dụng một cách hiệu quả, n
 nhắc lựa chọn cách thiết kế phù hợp nhất với nhu cầu ứng dụng của mình.
 </p>
 
-#### 3.1.1 Ứng dụng đa trang
+#### 3.2.1 Ứng dụng đa trang
 
 <p style='text-align: justify;'>
 &emsp;
@@ -33,7 +63,7 @@ Nhược điểm:
 - Các ứng dụng đa trang có nội dung lớn tải chậm, ảnh hưởng đến trải nghiệm của người dùng.
 - Khó thích nghi tốt với thiết bị di động.
 
-#### 3.1.2 Ứng dụng đơn trang
+#### 3.2.2 Ứng dụng đơn trang
 
 <p style='text-align: justify;'>
 &emsp;
@@ -57,3 +87,4 @@ Nhược điểm:
 - Khó khăn trong việc mở rộng.
 
 <div style="page-break-after: always;"></div>
+
