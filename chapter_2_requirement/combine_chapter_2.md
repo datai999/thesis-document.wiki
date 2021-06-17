@@ -1,4 +1,4 @@
 ### **2. Phân tích yêu cầu đề tài**
 
-!import[/chapter_2_requirement/part_2a.md]
+!import[/chapter_2_requirement/part_2a_role_feature.md]
 !export[/Chapter_2_requirement.md]
