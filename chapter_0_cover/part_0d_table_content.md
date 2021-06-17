@@ -8,7 +8,10 @@
   - 1.4. [Phạm vi của đề tài](https://github.com/datai999/thesis-document/wiki/Chapter_1_intro#14-phạm-vi-đề-tài) [6]
   - 1.5. [Khó khăn và thử thách](https://github.com/datai999/thesis-document/wiki/Chapter_1_intro#15-khó-khăn-thử-thách) [6]
 
-- 2. Phân tích yêu cầu đề tài:
+- 2. [Phân tích yêu cầu đề tài](https://github.com/datai999/thesis-document/wiki/Chapter_2_requirement) [7]:
+
+  - 2.1. [Phân chia người dùng](https://github.com/datai999/thesis-document/wiki/Chapter_2_requirement#21-phân-chia-người-dùng) [7]:
+  - 2.2. [Tính năng của hệ thống](https://github.com/datai999/thesis-document/wiki/Chapter_2_requirement#22-tính-năng-của-hệ-thống) [7]:
 
 - 3. Thiết kế hệ thống:
 
