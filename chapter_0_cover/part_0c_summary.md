@@ -22,10 +22,11 @@ qua ba giai đoạn, cụ thể như sau :
 
 - **Chương 1:** Tổng quan giới thiệu đề tài
 - **Chương 2:** Phân tích yêu cầu đề tài
-- **Chương 3:** Thiết kế hệ thống
+- **Chương 3:** Cơ sở lý thuyết
 - **Chương 4:** So sánh lựa chọn công nghệ
-- **Chương 5:** Thử nghiệm công nghệ
-- **Chương 6:** Tổng kết và hướng phát triển
+- **Chương 5:** Thiết kế hệ thống
+- **Chương 6:** Thử nghiệm công nghệ
+- **Chương 7:** Tổng kết và hướng phát triển
 
 &emsp;Phiên bản mới nhất của tài liệu này được cập nhật tại github wiki
 

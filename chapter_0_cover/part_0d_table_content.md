@@ -13,6 +13,8 @@
   - 2.1. [Phân chia người dùng](https://github.com/datai999/thesis-document/wiki/Chapter_2_requirement#21-phân-chia-người-dùng) [7]:
   - 2.2. [Tính năng của hệ thống](https://github.com/datai999/thesis-document/wiki/Chapter_2_requirement#22-tính-năng-của-hệ-thống) [7]:
 
+- 3. Cơ sở lý thuyết:
+
 - 3. Thiết kế hệ thống:
 
 - 4. So sánh lựa chọn công nghệ:
