@@ -25,7 +25,7 @@ BE: Java, Spring-boot, Hibernate, Heroku
 
 ## Link repository
 
-**Wiki** https://github.com/datai999/thesis-document/wiki
-**Document** https://github.com/datai999/thesis-document
-**Front-end** https://github.com/datai999/thesis
-**Back-end** https://github.com/datai999/thesis-service
+- **Wiki** https://github.com/datai999/thesis-document/wiki
+- **Document** https://github.com/datai999/thesis-document
+- **Front-end** https://github.com/datai999/thesis
+- **Back-end** https://github.com/datai999/thesis-service
