@@ -1,6 +1,6 @@
 <center> <h2>Mục lục</h2> </center>
 
-- 1.  Tổng quan giới thiệu đề tài
+- 1. Tổng quan giới thiệu đề tài
 
   - 1.1. Giới thiệu
   - 1.2. Các vấn đề hiện tại
@@ -17,3 +17,5 @@
 - 5. Thử nghiệm công nghệ
 
 - 6. Tổng kết và hướng phát triển
+
+<div style="page-break-after: always;"></div>

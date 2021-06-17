@@ -30,3 +30,5 @@ qua ba giai đoạn, cụ thể như sau :
 &emsp;Phiên bản mới nhất của tài liệu này được cập nhật tại github wiki
 
 > https://github.com/datai999/thesis-document/wiki
+
+<div style="page-break-after: always;"></div>
