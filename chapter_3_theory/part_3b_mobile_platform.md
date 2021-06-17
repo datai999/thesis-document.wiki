@@ -1,4 +1,4 @@
-#### 3.1 Native App, Hybrid App Cross Platform App
+#### 3.2 Native App, Hybrid App Cross Platform App
 
 <p style='text-align: justify;'>
 &emsp;
@@ -8,11 +8,11 @@ Mỗi công nghệ có những ưu điểm và nhược điểm khác nhau cần
 
 ![](../chapter_3_theory/img/na-h-cp.jpg)
 
-<center> Hình 3.1. Native App, Hybrid App và Cross Platform App</center>
+<center> Hình 3.2. Native App, Hybrid App và Cross Platform App</center>
 
 <div style="page-break-after: always;"></div>
 
-##### 3.1.1 Native App
+##### 3.2.1 Native App
 
 <p style='text-align: justify;'>
 &emsp;
@@ -22,7 +22,7 @@ Là những ứng dụng được viết riêng cho một loại nền tảng nh
 
 ![](../chapter_3_theory/img/na.jpg)
 
-<center> Hình 3.1.1. Native App </center>
+<center> Hình 3.2.1. Native App </center>
 
 Ưu điểm:
 
@@ -43,7 +43,7 @@ Nên dùng khi:
 
 <div style="page-break-after: always;"></div>
 
-##### 3.1.2 Hybrid App
+##### 3.2.2 Hybrid App
 
 <p style='text-align: justify;'>
 &emsp;
@@ -54,7 +54,7 @@ Lập trình viên sẽ tạo một khung rỗng chứa web và được chạy 
 
 ![](../chapter_3_theory/img/hebrid.jpg)
 
-<center> Hình 3.1.2. Hybrid App </center>
+<center> Hình 3.2.2. Hybrid App </center>
 
 Ưu điểm:
 
@@ -75,7 +75,7 @@ Nên dùng khi:
 
 <div style="page-break-after: always;"></div>
 
-##### 3.1.3 Cross Platform App
+##### 3.2.3 Cross Platform App
 
 <p style='text-align: justify;'>
 &emsp;
@@ -92,7 +92,7 @@ Chúng sẽ được biên dịch sang các phiên bản khác để phù hợp 
 
 ![](../chapter_3_theory/img/cp.jpg)
 
-<center> Hình 3.1.3. Cross Platform App </center>
+<center> Hình 3.2.3. Cross Platform App </center>
 
 Ưu điểm:
 
