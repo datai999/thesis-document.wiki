@@ -1,10 +1,16 @@
 ### **3. Cơ sở lý thuyết**
 
-web
+#### 3.1 Web và Web-base App
 
-web-base app
+##### 3.1.1 Web
 
-#### 3.2 Native App, Hybrid App Cross Platform App
+<div style="page-break-after: always;"></div>
+
+##### 3.1.2 Web-base App
+
+<div style="page-break-after: always;"></div>
+
+#### 3.2 Native App, Hybrid App và Cross Platform App
 
 <p style='text-align: justify;'>
 &emsp;
