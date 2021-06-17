@@ -12,7 +12,7 @@ cá nhân có nhu cầu sử dụng. Nhóm đưa ra các vai trò, người dùn
 - Giáo vụ
 - Giảng viên
 
-#### 2.1 Tính năng của hệ thống
+#### 2.2 Tính năng của hệ thống
 
 - Quản lý thông tin nhân sự (Giáo vụ, Giảng viên, Sinh viên)
 
