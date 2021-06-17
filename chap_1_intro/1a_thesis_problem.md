@@ -1,1 +1,0 @@
-Giới thiệu hệ thóng đánh giá luận văn và vấn đề hiện tại
