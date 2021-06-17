@@ -1,4 +1,4 @@
-#### 3.2 Native App, Hybrid App Cross Platform App
+#### 3.2 Native App, Hybrid App và Cross Platform App
 
 <p style='text-align: justify;'>
 &emsp;

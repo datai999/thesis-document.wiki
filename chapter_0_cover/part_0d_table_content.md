@@ -13,7 +13,15 @@
   - 2.1. [Phân chia người dùng](https://github.com/datai999/thesis-document/wiki/Chapter_2_requirement#21-phân-chia-người-dùng) [7]:
   - 2.2. [Tính năng của hệ thống](https://github.com/datai999/thesis-document/wiki/Chapter_2_requirement#22-tính-năng-của-hệ-thống) [7]:
 
-- 3. Cơ sở lý thuyết:
+- 3. [Cơ sở lý thuyết](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory) [8]:
+
+  - 3.1. [Web và Web-base App](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#31-web-va-web-base-app) [8]:
+    - 3.2.1. [Web](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory) [8]:
+    - 3.2.1. [Web-base App](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory) [9]:
+  - 3.2. [Native App, Hybrid App và Cross Platform App]:(https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#32) [10]:
+    - 3.2.1. [Native App]
+    - 3.2.2. [Hybrid App]
+    - 3.2.3. [Cross Platform App]
 
 - 3. Thiết kế hệ thống:
 
