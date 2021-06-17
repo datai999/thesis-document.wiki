@@ -4,7 +4,7 @@ Graduate thesis evaluation system!!!
 
 This is the wiki of the thesis project made by [@datai999](https://github.com/datai999)
 
-You can read this wiki from [Chapter_0_cover](https://github.com/datai999/thesis-document/wiki/Chapter_0_cover) in right screen
+You can read this wiki start from [Chapter_0_cover](https://github.com/datai999/thesis-document/wiki/Chapter_0_cover) in right screen
 
 ## Demo
 
