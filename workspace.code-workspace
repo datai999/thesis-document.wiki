@@ -2,12 +2,6 @@
 	"folders": [
     {
       "path": "."
-    },
-    {
-      "path": "..\\thesis"
-    },
-    {
-      "path": "..\\thesis-document"
     }
   ],
   "settings": {}
