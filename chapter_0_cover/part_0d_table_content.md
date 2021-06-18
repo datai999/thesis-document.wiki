@@ -15,8 +15,8 @@
 
 - 3. [Cơ sở lý thuyết](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#3-cơ-sở-lý-thuyết) [8]:
 
-  - 3.1. [Web và Web-base App](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#31-web-và-web-base-app) [8]:
-    - 3.1.1. [Web](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#311-web) [8]
+  - 3.1. [Web App và Web-base App](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#31-web-app-và-web-base-app) [8]:
+    - 3.1.1. [Web App](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#311-web-app) [8]
     - 3.1.2. [Web-base App](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#312-web-base-app) [9]
   - 3.2. [Native App, Hybrid App và Cross Platform App](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#32-native-app-hybrid-app-và-cross-platform-app) [10]:
     - 3.2.1. [Native App](https://github.com/datai999/thesis-document/wiki/Chapter_3_theory#321-native-app) [10]
