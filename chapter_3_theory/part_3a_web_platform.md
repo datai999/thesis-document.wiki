@@ -10,7 +10,7 @@ Thông qua ứng dụng web người dùng có thể thực hiện được nhi�
 Web app có tính tương tác cao hơn website rất nhiều.
 </p>
 
-![](../chapter_3_theory/img/wa.png)
+![1](../chapter_3_theory/img/wa.png)
 
 <center> Hình 3.1.1. Web Application </center>
 
